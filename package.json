@@ -1,5 +1,6 @@
 {
   "name": "web",
+<<<<<<< HEAD
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -16,5 +17,20 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.18.2"
+=======
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.8"
+>>>>>>> a6979c13bf98219ceb07c7661a715f7c0d006144
   }
 }
